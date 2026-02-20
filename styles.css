@@ -1,7 +1,7 @@
 /* --- Fonts --- */
 
 /* SN Pro - Main */
-@import url('https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
 
 
 /* 
@@ -13,7 +13,7 @@
 }
 
 body {
-    font-family: 'SN Pro', sans-serif;
+    font-family: 'Lato', sans-serif;
     display: flex; /* So cnetering is easier */
     flex-direction: column; /* This flexbox takes up whole page, by default it is flex row */
     align-items: center; /* Align items = horizontal - centre of the column */
