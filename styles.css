@@ -52,6 +52,13 @@ body {
 
 .circle-container {
     position: fixed;
+    /* top and left below basically pushes the circle in and up by 100px*/
+    top: -100px;
+    left: -100px;
+}
+
+.circle {
+    background-color: #ff7979;
 }
 
 
