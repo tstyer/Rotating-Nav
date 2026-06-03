@@ -45,8 +45,8 @@ body {
 }
 
 .content img {
-    height: 400px !important;
-    width: 300px !important;
+    max-height: 300px !important;
+    max-width: 100% !important;
     border-radius: 10px;
 }
 
@@ -81,12 +81,40 @@ body {
     color: #fff;
 }
 
+/* on the focus state, when you click on it, there will be no outline */
+.circle button:focus {
+    outline: none;
+}
+
+.circle button#open {
+    left: 60%;
+}
+
+.circle button#close {
+    top: 60%;
+    transform: rotate(90deg);
+    transform-origin: top left;
+}
+
 .content {
     display: flex;
     flex-direction: column;
     align-items: center; 
     justify-content: center;
+    max-width: 1000px;
+    margin: 50px auto;
 }
+
+.content h1 {
+    margin: 0;
+}
+
+.content small {
+    color: #555;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
 
 
 
