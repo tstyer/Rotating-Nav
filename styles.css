@@ -97,6 +97,11 @@ body {
     z-index: 100;
 }
 
+container.show-nav +nav li {
+    transform: translateX(0);
+    transition-delay: 0.4s;
+}
+
 nav ul {
     list-style: none;
     padding-left: 30px;
@@ -120,10 +125,12 @@ nav ul li i {
 /* the below '+ li' means to make the initial set of li's stick out */
 nav ul li + li {
     margin-left: 15px;
+    transform: translateX(-150%);
 }
 
 nav ul li + li + li {
     margin-left: 30px;
+    transform: translateX(-200%);
 }
 
 nav {
