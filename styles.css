@@ -14,9 +14,46 @@
 
 body {
     font-family: 'Lato', sans-serif;
-    display: flex; /* So cnetering is easier */
-    flex-direction: column; /* This flexbox takes up whole page, by default it is flex row */
-    align-items: center; /* Align items = horizontal - centre of the column */
-    justify-content: center; /* Centres them vertically */
-    height: 100vh; /* height of 100vh takes up 100% of the browser screen */
+    margin: 0;
+    background-color: #333;
+    color: #222;
+    /* overflow-x means that any overflow on the x access is hidden, so you can only scroll vertically, which is the overflow-y not affected.  */
+    overflow-x: hidden;
 }
+
+.container {
+    background-color: #fff;
+    transform-origin: top left;
+    /* always add a transition to the element that is being transformed
+        so, on-click, it activated the transition, which holds the transform effect.
+    */
+    transition: transform 0.5s linear;
+     /* transition is a shorthand property for transition-property, transition-duration, transition-timing-function, and transition-delay.*/
+
+     width: 100vw;
+     height: 100vh;
+     padding: 30px;
+}       
+
+
+/* on-clic, add the show-nav class to container.*/
+
+.container.shown-nav {
+    /* can rotate nav with the transform property, and adding the rotate method */
+    transform: rotate(-30deg);
+
+}
+
+.content img {
+    height: 400px !important;
+    width: 300px !important;
+    border-radius: 10px;
+}
+
+.circle-container {
+    position: fixed;
+}
+
+
+
+

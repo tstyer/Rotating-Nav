@@ -1,0 +1,23 @@
+{
+  "name": "rotating_nav",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000R\u0000o\u0000t\u0000a\u0000t\u0000i\u0000n\u0000g\u0000-\u0000N\u0000a\u0000v\u0000\r\u0000 \u0000",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tstyer/Rotating-Nav.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tstyer/Rotating-Nav/issues"
+  },
+  "homepage": "https://github.com/tstyer/Rotating-Nav#readme",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
