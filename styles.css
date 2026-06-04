@@ -69,6 +69,11 @@ body {
     transition: transform 0.5s linear;
 }
 
+/* this rotates the circle anti-clockwise so it brings in the other icon to click */
+.container.show-nav .circle {
+    transform: rotate(-70deg);
+}
+
 .circle button {
     position: absolute;
     top: 50%;
@@ -97,7 +102,7 @@ body {
     z-index: 100;
 }
 
-container.show-nav +nav li {
+.container.show-nav +nav li {
     transform: translateX(0);
     transition-delay: 0.4s;
 }
@@ -136,7 +141,7 @@ nav ul li + li + li {
 nav {
     position: fixed;
     bottom: 40px;
-    left: 40px;
+    left: 0px;
 }
 
 .content {
